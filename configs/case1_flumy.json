@@ -36,11 +36,11 @@
             }
         },
         "data": {
-            "train_image": "/mnt/sda_data/tharitt/diffsim/data/slice_data_2d/train",
-            "test_image": "/mnt/sda_data/tharitt/diffsim/data/slice_data_2d/test"
+            "train_image": "/mnt/sda_data/tharitt/diffsim/data/slice_data_2d_low_sin/train",
+            "test_image": "/mnt/sda_data/tharitt/diffsim/data/slice_data_2d_low_sin/test"
         },
         "training": {
-            "epochs": 1000,
+            "epochs": 500,
             "batch_size": 64,
             "lr": 5e-5,
             "loss": "mse",

@@ -47,19 +47,19 @@ def parse_args():
     parser.add_argument(
         "--facies_dir",
         type=str,
-        default="/mnt/sda_data/tharitt/diffsim/data/flumy3d/facies",
+        default="/mnt/sda_data/tharitt/diffsim/data/flumy3d_low_sin/facies",
         help="Directory with 3D facies .npy cubes",
     )
     parser.add_argument(
         "--rms_dir",
         type=str,
-        default="/mnt/sda_data/tharitt/diffsim/data/flumy3d/rms",
+        default="/mnt/sda_data/tharitt/diffsim/data/flumy3d_low_sin/rms",
         help="Directory with 3D RMS .npy cubes",
     )
     parser.add_argument(
         "--output_dir",
         type=str,
-        default="/mnt/sda_data/tharitt/diffsim/data/slice_data_2d",
+        default="/mnt/sda_data/tharitt/diffsim/data/slice_data_2d_low_sin",
         help="Output root (will contain train/ and test/ subdirs)",
     )
     parser.add_argument(
